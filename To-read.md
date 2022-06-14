@@ -46,6 +46,9 @@ https://levelup.gitconnected.com/20-git-commands-i-use-nearly-every-day-with-exa
 ## Auto deploy to Heroku from Github error
 https://stackoverflow.com/questions/71892543/heroku-and-github-items-could-not-be-retrieved-internal-server-error
 
+## Mangodb playground
+https://mongoplayground.net/
+
 # Submit form without reloading
 
 `$('#reviewForm').on("submit", function(event) {`
