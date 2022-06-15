@@ -49,6 +49,9 @@ https://stackoverflow.com/questions/71892543/heroku-and-github-items-could-not-b
 ## Mangodb playground
 https://mongoplayground.net/
 
+## MongoDB: How to match documents where all array elements match predicate
+http://www.askasya.com/post/matchallarrayelements/
+
 # Submit form without reloading
 
 `$('#reviewForm').on("submit", function(event) {`
