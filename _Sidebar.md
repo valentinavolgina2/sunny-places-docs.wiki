@@ -7,3 +7,4 @@
 * [FAQ](https://github.com/valentinavolgina2/sunny-places-docs/wiki/FAQ)
 * [Alerts](https://github.com/valentinavolgina2/sunny-places-docs/wiki/Alerts-data-from-open-weather-api)
 * [SSE](https://github.com/valentinavolgina2/sunny-places-docs/wiki/Server-sent-event)
+* [Pricing](https://github.com/valentinavolgina2/sunny-places-docs/wiki/Pricing)
