@@ -59,6 +59,10 @@ https://www.ventusky.com/
 https://blog.logicwind.com/caching-in-nodejs/
 https://developer.redis.com/create/heroku/herokunodejs/
 
+## Hikes
+https://3minutehikes.wordpress.com/the-hikes/
+
+
 # Submit form without reloading
 
 `$('#reviewForm').on("submit", function(event) {`
