@@ -59,8 +59,12 @@ https://www.ventusky.com/
 https://blog.logicwind.com/caching-in-nodejs/
 https://developer.redis.com/create/heroku/herokunodejs/
 
+## Load testing
+https://devcenter.heroku.com/articles/application-load-testing
+
 ## Hikes
 https://3minutehikes.wordpress.com/the-hikes/
+https://help.heroku.com/0K37UK3A/which-dynos-will-my-app-need-and-how-many-of-them
 
 
 # Submit form without reloading
