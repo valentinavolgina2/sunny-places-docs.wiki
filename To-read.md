@@ -59,6 +59,7 @@ https://www.ventusky.com/
 ## Caching in Nodejs
 https://blog.logicwind.com/caching-in-nodejs/
 https://developer.redis.com/create/heroku/herokunodejs/
+https://www.mixmax.com/engineering/chrome-back-button-cache-no-store
 
 ## Load testing
 https://devcenter.heroku.com/articles/application-load-testing
