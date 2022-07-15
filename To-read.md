@@ -1,4 +1,5 @@
 # Node js architecture
+https://habr.com/ru/company/ruvds/blog/321104/
 https://www.esparkinfo.com/node-js-architecture.html
 
 ## Long polling
