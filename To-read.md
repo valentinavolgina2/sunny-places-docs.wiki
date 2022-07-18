@@ -58,21 +58,37 @@ https://www.ventusky.com/
 
 ## Caching in Nodejs
 https://blog.logicwind.com/caching-in-nodejs/
+
 https://developer.redis.com/create/heroku/herokunodejs/
+
 https://www.mixmax.com/engineering/chrome-back-button-cache-no-store
+
 
 ## Load testing
 https://devcenter.heroku.com/articles/application-load-testing
 
 ## Hikes
 https://3minutehikes.wordpress.com/the-hikes/
+
 https://help.heroku.com/0K37UK3A/which-dynos-will-my-app-need-and-how-many-of-them
 
+
 # Caching
+
+## Static files
 https://blog.logrocket.com/caching-headers-a-practical-guide-for-frontend-developers/
+
 https://regbrain.com/article/cache-headers-express-js
+
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching
+
 https://web.dev/performance-get-started-httpcaching-6/
+
+
+## Redis (server-side caching)
+https://medium.com/the-node-js-collection/simple-server-side-cache-for-express-js-with-node-js-45ff296ca0f0
+
+https://mytrashcode.com/redis-on-heroku
 
 
 # Submit form without reloading
