@@ -84,6 +84,7 @@ https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching
 
 https://web.dev/performance-get-started-httpcaching-6/
 
+https://web.dev/i18n/ru/http-cache/
 
 ## Redis (server-side caching)
 https://medium.com/the-node-js-collection/simple-server-side-cache-for-express-js-with-node-js-45ff296ca0f0
