@@ -87,6 +87,8 @@ https://web.dev/performance-get-started-httpcaching-6/
 https://web.dev/i18n/ru/http-cache/
 
 ## Redis (server-side caching)
+https://www.youtube.com/watch?v=_nFwPTHOMIY
+
 https://medium.com/the-node-js-collection/simple-server-side-cache-for-express-js-with-node-js-45ff296ca0f0
 
 https://mytrashcode.com/redis-on-heroku
