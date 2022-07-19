@@ -91,6 +91,8 @@ https://www.youtube.com/watch?v=_nFwPTHOMIY
 
 https://www.digitalocean.com/community/tutorials/how-to-implement-caching-in-node-js-using-redis
 
+https://devcenter.heroku.com/articles/connecting-heroku-redis
+
 https://medium.com/the-node-js-collection/simple-server-side-cache-for-express-js-with-node-js-45ff296ca0f0
 
 https://mytrashcode.com/redis-on-heroku
