@@ -48,6 +48,7 @@
 5. [Navigation and Weather Filter Icons](https://drive.google.com/drive/folders/1da26R2rdAKZOEtKM9GpbcUt5TMo1Mtv4?usp=sharing)
 6. [Favicons](https://drive.google.com/drive/folders/1-rOW3DyZxV17oGNVKr0nknwANpaNMCTj?usp=sharing)
 7. [Facilities and Convenience icons](https://drive.google.com/drive/folders/11NQz_uBvVhH--9iCNzjMMxXhp5QbeFhH)
+8. [Free icons](https://www.iconfinder.com/)
 
 ##  Texts
 
