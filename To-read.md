@@ -98,6 +98,19 @@ https://medium.com/the-node-js-collection/simple-server-side-cache-for-express-j
 https://mytrashcode.com/redis-on-heroku
 
 
+# Workers (Background jobs)
+
+https://devcenter.heroku.com/articles/node-redis-workers
+
+https://devcenter.heroku.com/articles/request-timeout#debugging-request-timeouts
+
+https://www.youtube.com/watch?v=b7DJEAJZsG0
+
+# Scheduled jobs
+
+https://www.youtube.com/watch?v=StkFajPnd7w
+
+
 # Submit form without reloading
 
 `$('#reviewForm').on("submit", function(event) {`
