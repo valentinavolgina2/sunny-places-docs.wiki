@@ -106,6 +106,8 @@ https://devcenter.heroku.com/articles/request-timeout#debugging-request-timeouts
 
 https://www.youtube.com/watch?v=b7DJEAJZsG0
 
+https://codeburst.io/worker-processes-with-heroku-by-example-49863913008f
+
 # Scheduled jobs
 
 https://www.youtube.com/watch?v=StkFajPnd7w
