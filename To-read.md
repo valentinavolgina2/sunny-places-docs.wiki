@@ -108,6 +108,16 @@ https://www.youtube.com/watch?v=b7DJEAJZsG0
 
 https://codeburst.io/worker-processes-with-heroku-by-example-49863913008f
 
+## Bull
+
+https://optimalbits.github.io/bull/
+
+https://github.com/felixmosh/bull-board
+
+https://github.com/OptimalBits/bull
+
+
+
 # Scheduled jobs
 
 https://www.youtube.com/watch?v=StkFajPnd7w
