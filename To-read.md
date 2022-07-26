@@ -11,6 +11,8 @@ https://javascript.info/server-sent-events
 
 https://www.digitalocean.com/community/tutorials/nodejs-server-sent-events-build-realtime-app
 
+https://www.youtube.com/watch?v=d06PFSHfdzM
+
 ## WebSocket
 https://javascript.info/websocket
 
