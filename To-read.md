@@ -125,6 +125,13 @@ https://github.com/OptimalBits/bull
 https://www.youtube.com/watch?v=StkFajPnd7w
 
 
+# Notification library
+
+https://jsuites.net/v4/core/javascript-toast
+
+https://github.com/jsuites/jsuites/blob/master/src/notification.js
+
+
 # Submit form without reloading
 
 `$('#reviewForm').on("submit", function(event) {`
