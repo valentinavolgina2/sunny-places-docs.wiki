@@ -71,6 +71,10 @@ https://www.mixmax.com/engineering/chrome-back-button-cache-no-store
 ## Load testing
 https://devcenter.heroku.com/articles/application-load-testing
 
+
+## Heroku dynos
+https://railsautoscale.com/how-many-dynos/
+
 ## Hikes
 https://3minutehikes.wordpress.com/the-hikes/
 
