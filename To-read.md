@@ -60,6 +60,8 @@ http://www.askasya.com/post/matchallarrayelements/
 ## Weather website
 https://www.ventusky.com/
 
+https://en.wikipedia.org/wiki/Severe_weather_terminology_(United_States)
+
 ## Caching in Nodejs
 https://blog.logicwind.com/caching-in-nodejs/
 
