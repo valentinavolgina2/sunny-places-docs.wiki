@@ -1,3 +1,14 @@
+# Links
+
+https://en.wikipedia.org/wiki/Severe_weather_terminology_(United_States)
+
+https://www.accuweather.com/en/us/severe-weather
+
+https://www.airnow.gov/?reportingArea=Darrington&stateCode=WA
+
+
+
+
 ,"alerts":[{"sender_name":"NWS Seattle (Northwest Washington)","event":"Flood Watch","start":1636739220,"end":1636897860,"description":".A pair of atmospheric river events will impact western Washington\ninto early next week. The first began Thursday and rain will\ngradually taper off into this evening. The second will begin to\nimpact the region Saturday evening and continue through Monday.\nFlooding is likely to continue through Tuesday.\n...FLOOD WATCH NOW IN EFFECT THROUGH TUESDAY AFTERNOON...\n* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n* WHERE...Portions of western Washington including Clallam,\nJefferson, Grays Harbor, Mason, Whatcom, Skagit, Snohomish, King,\nand Pierce counties.\n* WHEN...Through Tuesday afternoon. Rivers will recede between storm\nsystems, but for some locations (particularly Snohomish County\nnorthward, the second river crests will likely be higher than the\nfirst.\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations\nacross western Washington.\n* ADDITIONAL DETAILS...\n- A pair of atmospheric river events will impact western\nWashington into early next week. The first began Thursday and\nrain will gradually taper off into this evening. The second\nwill begin to impact the region Saturday evening and continue\nthrough Monday. Flooding is likely to continue through\nTuesday.\n- http://www.weather.gov/safety/flood","tags":["Flood"]},{"sender_name":"NWS Seattle (Northwest Washington)","event":"Special Weather Statement","start":1636681920,"end":1636761600,"description":"...HEAVY RAINFALL HAS LEAD TO AN INCREASED THREAT OF LANDSLIDES\nIN WESTERN WASHINGTON...\nRainfall amounts of 3-8 inches over the past 7 days has led to\nhigh soil moisture levels across western Washington. Additional\nrainfall amounts of 1-3 inches across the lowlands and 4-6 inches\nacross the mountains is expected with the next system impacting\nthe region through Friday. This will continue to put extra pressure\non soil instability and lead to an increased threat of landslides.\nFor more information about current conditions, visit\nwww.weather.gov/seattle, select Hydrology, and then scroll down\nfor the links to the landslide information pages.\nFor more information on landslides, visit the website for the\nWashington State Department of Natural Resources landslide\ngeologic hazards at: http://bit.ly/2mtA3wn","tags":[]}]}
 
 
