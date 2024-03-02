@@ -1,6 +1,7 @@
 #### [Home](https://github.com/valentinavolgina2/sunny-hikes/wiki)
 
 #### Developer guide
+* [Application tools](https://github.com/valentinavolgina2/sunny-places-docs/wiki/Application-tools)
 * [Design](https://github.com/valentinavolgina2/sunny-places-docs/wiki/Design-assets)
 * [Testing](https://github.com/valentinavolgina2/sunny-places-docs/wiki/Testing)
 * [To read](https://github.com/valentinavolgina2/sunny-places-docs/wiki/To-read)
